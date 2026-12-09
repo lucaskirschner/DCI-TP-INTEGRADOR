@@ -5434,6 +5434,12 @@
 		(uuid "05b04683-7620-49a5-844e-77e34483487b")
 	)
 	(junction
+		(at 55.88 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0b8595e6-e3cc-4452-896c-f6dabe4713f0")
+	)
+	(junction
 		(at 190.5 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6027,16 +6033,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 173.99) (xy 45.72 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f4e163a-4a71-41a7-b2ba-f3c9eac6d860")
-	)
-	(wire
-		(pts
 			(xy 40.64 93.98) (xy 53.34 93.98)
 		)
 		(stroke
@@ -6204,16 +6200,6 @@
 			(type default)
 		)
 		(uuid "42ee80f5-2c34-4cde-81f4-194b1db0f403")
-	)
-	(wire
-		(pts
-			(xy 46.99 173.99) (xy 45.72 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4612449d-d82a-4fb5-a29a-f0002ada76e5")
 	)
 	(wire
 		(pts
@@ -6877,6 +6863,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 173.99) (xy 48.26 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a29958b6-3c02-403b-ad1b-9e7c16d8cd1b")
+	)
+	(wire
+		(pts
 			(xy 116.84 85.09) (xy 116.84 78.74)
 		)
 		(stroke
@@ -7327,6 +7323,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 179.07) (xy 55.88 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e090f5bc-931c-410e-b3fc-f891004987fa")
+	)
+	(wire
+		(pts
 			(xy 245.11 137.16) (xy 245.11 146.05)
 		)
 		(stroke
@@ -7424,16 +7430,6 @@
 			(type default)
 		)
 		(uuid "ee287abd-693d-450f-b0e2-4c8819cd37f3")
-	)
-	(wire
-		(pts
-			(xy 55.88 173.99) (xy 54.61 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef2f7a7d-2866-4984-a30a-02d2a6bd28c8")
 	)
 	(wire
 		(pts
@@ -12173,7 +12169,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 50.8 173.99 270)
+		(at 52.07 173.99 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12183,7 +12179,7 @@
 		(dnp no)
 		(uuid "2d3de443-58a3-454e-a0f1-462e70741e68")
 		(property "Reference" "C33"
-			(at 45.72 172.466 90)
+			(at 46.99 172.466 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12194,7 +12190,7 @@
 			)
 		)
 		(property "Value" "1000pF"
-			(at 50.038 177.8 90)
+			(at 48.514 177.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12205,7 +12201,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1812_4532Metric"
-			(at 46.99 174.9552 0)
+			(at 48.26 174.9552 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12216,7 +12212,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 173.99 0)
+			(at 52.07 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12227,7 +12223,7 @@
 			)
 		)
 		(property "Description" "CAP CER 1000PF 2KV X7R 1812"
-			(at 50.8 173.99 0)
+			(at 52.07 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12238,7 +12234,7 @@
 			)
 		)
 		(property "MPN" "GR443QR73D102KW01L"
-			(at 50.8 173.99 90)
+			(at 52.07 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12249,7 +12245,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 50.8 173.99 90)
+			(at 52.07 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12260,7 +12256,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 50.8 173.99 90)
+			(at 52.07 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12271,7 +12267,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Murata Electronics"
-			(at 50.8 173.99 90)
+			(at 52.07 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12282,7 +12278,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 50.8 173.99 90)
+			(at 52.07 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12293,7 +12289,7 @@
 			)
 		)
 		(property "PARTREV" ""
-			(at 50.8 173.99 90)
+			(at 52.07 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12304,7 +12300,7 @@
 			)
 		)
 		(property "STANDARD" ""
-			(at 50.8 173.99 90)
+			(at 52.07 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12315,7 +12311,7 @@
 			)
 		)
 		(property "Digikey Part #" "490-12531-2-ND"
-			(at 50.8 173.99 90)
+			(at 52.07 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12504,7 +12500,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "31e07af6-6f62-4651-b9f6-52a9290b40ec")
 		(property "Reference" "#PWR065"
 			(at 55.88 184.15 0)
@@ -12517,8 +12512,8 @@
 				)
 			)
 		)
-		(property "Value" "SHIELD"
-			(at 55.753 182.88 0)
+		(property "Value" "RJ45_SHIELD"
+			(at 56.642 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14652,7 +14647,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Amphenol ICC"
+		(property "MANUFACTURER" "Amphenol"
 			(at 58.42 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -14663,7 +14658,7 @@
 				)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+		(property "MAXIMUM_PACKAGE_HEIGHT" "13.05 mm"
 			(at 58.42 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -14674,7 +14669,7 @@
 				)
 			)
 		)
-		(property "PARTREV" ""
+		(property "PARTREV" "CX1"
 			(at 58.42 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -14685,7 +14680,7 @@
 				)
 			)
 		)
-		(property "STANDARD" ""
+		(property "STANDARD" "Manufacturer Recommendations"
 			(at 58.42 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -23946,6 +23941,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 57.15 179.07 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c328b8ca-b91b-4d46-a39a-bf512bb36e93")
+		(property "Reference" "#FLG07"
+			(at 59.055 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 60.96 179.0699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.15 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 57.15 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6672c2ec-7476-4ef4-87f6-a23bd43ada8d")
+		)
+		(instances
+			(project "USB3_ETH_Board"
+				(path "/4c9bb675-5772-48b6-868d-0eecda0e4123"
+					(reference "#FLG07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 40.64 173.99 0)
 		(unit 1)
@@ -23968,7 +24042,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 41.148 176.276 0)
+			(at 40.894 176.276 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25434,7 +25508,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 45.72 179.07 0)
+		(at 48.26 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25444,7 +25518,7 @@
 		(dnp no)
 		(uuid "e2f243f7-a6f5-4b0f-9730-b7c526ab22d6")
 		(property "Reference" "#PWR064"
-			(at 45.72 185.42 0)
+			(at 48.26 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25455,7 +25529,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.72 182.88 0)
+			(at 48.26 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25465,7 +25539,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 179.07 0)
+			(at 48.26 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25476,7 +25550,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 179.07 0)
+			(at 48.26 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25487,7 +25561,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 45.72 179.07 0)
+			(at 48.26 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26334,7 +26408,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "eabb3de8-6e9a-4eb8-8feb-8c45c7b1ecb6")
 		(property "Reference" "#PWR059"
 			(at 127 180.34 0)
@@ -26347,14 +26420,15 @@
 				)
 			)
 		)
-		(property "Value" "SHIELD"
-			(at 126.873 179.07 0)
+		(property "Value" "USB_SHIELD"
+			(at 121.666 178.816 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
